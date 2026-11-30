@@ -14,6 +14,7 @@ img/         – logo a fotky (WebP)
 Settings → Pages → Source: *Deploy from a branch* → Branch: `main`, priečinok `/ (root)` → Save.
 
 ## Treba doplniť
-- [ ] E-mail, adresu sídla a IČO v sekcii Kontakt (`index.html`, hľadať `TODO`)
+- [ ] E-mail v sekcii Kontakt (`index.html`, hľadať `TODO`)
+- [ ] Reálne fotky do Fotogalérie v sekcii Realizácie
 - [ ] Formulár: zaregistrovať na https://formspree.io a nahradiť `VAS_FORM_ID`
 - [ ] Vlastná doména: pridať súbor `CNAME` s textom `eltik.sk` a nastaviť DNS
