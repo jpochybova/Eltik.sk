@@ -414,3 +414,37 @@ p  { margin: 0 0 1em; }
   .stat strong { font-size: 1.5rem; }
   .timeline li { grid-template-columns: 1fr; gap: 2px; padding-left: 22px; }
 }
+
+/* O nás – budova firmy viditeľná vpravo */
+#o-nas.section--photo-right {
+  background:
+    linear-gradient(90deg, rgba(8,20,52,.95) 0%, rgba(8,20,52,.82) 45%, rgba(8,20,52,.2) 100%),
+    var(--photo) 70% center / cover no-repeat;
+  background-color: var(--navy);
+}
+
+/* Realizácie na tmavej fotke */
+.section--refs {
+  background:
+    linear-gradient(90deg, rgba(8,20,52,.95) 0%, rgba(8,20,52,.88) 55%, rgba(8,20,52,.65) 100%),
+    var(--photo) right 62% / cover no-repeat;
+  background-color: var(--navy);
+}
+.section--refs .clients span { background: rgba(65,105,225,.25); color: #DCE5FF; }
+.section--refs .timeline { border-left-color: rgba(157,180,255,.35); }
+.section--refs .timeline li::before { background: var(--navy); border-color: #7E9BFF; }
+.section--refs .timeline__year { color: #9DB4FF; }
+.section--refs .timeline p { color: #C4CEEA; }
+.section--refs .project--placeholder { background: rgba(255,255,255,.06); border-color: rgba(157,180,255,.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.section--refs .project__ph { background: rgba(255,255,255,.05); }
+.section--refs .project__ph svg { stroke: #9DB4FF; }
+.section--refs .project__body p { color: #C4CEEA; }
+.section--refs .project:hover { box-shadow: none; }
+
+@media (max-width: 600px) {
+  #o-nas.section--photo-right, .section--refs {
+    background:
+      linear-gradient(180deg, rgba(8,20,52,.8) 0%, rgba(8,20,52,.92) 100%),
+      var(--photo) center / cover no-repeat;
+  }
+}
