@@ -53,3 +53,19 @@
   // Aktuálny rok v päte
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
+
+// Kým nie je nastavený Formspree, formulár neodosiela a zobrazí oznam
+(function () {
+  const form = document.querySelector('.form');
+  if (!form || form.action.indexOf('VAS_FORM_ID') === -1) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    let note = form.querySelector('.form__note');
+    if (!note) {
+      note = document.createElement('p');
+      note.className = 'form__note';
+      form.appendChild(note);
+    }
+    note.textContent = 'Formulár zatiaľ nie je aktívny. Zavolajte nám prosím na 0918 771 607 alebo 0905 608 771.';
+  });
+})();

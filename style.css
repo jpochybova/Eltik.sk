@@ -464,3 +464,4 @@ p  { margin: 0 0 1em; }
   .photo-caption { position: static; margin: 28px 20px 0; }
   #o-nas { flex-direction: column; align-items: stretch; }
 }
+.form__note { margin: 0; padding: .8em 1em; border-radius: 10px; background: #FFF4E0; color: #7A4B00; font-size: .95rem; }
