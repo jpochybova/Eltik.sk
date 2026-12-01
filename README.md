@@ -17,4 +17,5 @@ Settings → Pages → Source: *Deploy from a branch* → Branch: `main`, prieč
 - [ ] E-mail v sekcii Kontakt (`index.html`, hľadať `TODO`)
 - [ ] Reálne fotky do Fotogalérie v sekcii Realizácie
 - [ ] Formulár: zaregistrovať na https://formspree.io a nahradiť `VAS_FORM_ID`
-- [ ] Vlastná doména: pridať súbor `CNAME` s textom `eltik.sk` a nastaviť DNS
+- [x] Vlastná doména: súbor `CNAME` (`eltik.sk`) pridaný
+- [ ] DNS u registrátora nastaviť podľa [DOMENA.md](DOMENA.md)
